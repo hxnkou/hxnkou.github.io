@@ -25,7 +25,7 @@ body, .table th /* Background Image, font family, font color */ {
 		animation: drift 120s linear infinite;
 		/* slow drifting */
 		z-index: -1;
-	}
+}
 a /* Links on entire page */ {
     color: #b3b3b3;
     transition:.5s ease;
