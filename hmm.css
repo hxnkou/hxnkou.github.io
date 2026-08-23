@@ -1,0 +1,1379 @@
+/*=======================================================
+   CSS Layout & Theme Created by #175812
+   Please do not remove or alter this credit note.
+   =======================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Brawler:wght@400;700&family=Courgette&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=The+Nautigal:wght@400;700&display=swap');
+
+body {
+background-image: url('https://images.unsplash.com/photo-1492446190781-58ac4285911d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxleHBsb3JlLWZlZWR8OXx8fGVufDB8fHx8fA%3D%3D');
+
+  font-family: "EB Garamond", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 15px!important;}
+
+
+#header .navbar-main/*Top Links*/
+
+
+{
+
+
+background-color: rgba(10, 17, 24, 0.75);
+
+  font-family: "EB Garamond", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size: 30px!important;}
+
+#header .navbar-main .navbar-nav {
+    display: flex !important;
+    justify-content: space-around !important;
+    width: 100% !important;
+}
+
+
+#header .navbar-main .nav-link i,
+#header .navbar-main .nav-link svg,
+#header .navbar-main .nav-link img {
+    margin-right: 6px !important;
+}
+
+#header .navbar-status/*"Welcome Back..."*/
+
+
+{
+
+
+background-color: rgba(37, 51, 66, 0.75);
+
+
+color: #E2C088 !important;
+
+
+}
+
+.navbar-status button/*Username on navbar */
+
+
+{
+
+
+box-shadow: none!important;
+
+
+color: #F4F6F8!important;
+
+
+}
+
+.navbar-status button:hover {
+
+
+box-shadow: none!important;
+
+
+color: #FFE699!important;
+
+
+}
+
+.dropdown-menu,
+
+
+.dropdown-item,
+
+
+.note-editor.note-airframe .note-editing-area .note-editable,
+
+
+.input-group-text,
+
+
+.note-editor.note-frame .note-editing-area .note-editable {
+
+
+background-color: rgba(37, 51, 66)
+
+
+}
+
+.dropdown-item {
+
+
+background-color: transparent!important
+
+
+}
+
+.dropdown-divider {
+
+
+border: 1px solid #D49B4B
+
+
+}
+
+a.dropdown-item {
+
+
+color: #F4F6F8 !important
+
+
+}
+
+a.dropdown-item:hover {
+
+
+color: #FFE699 !important;
+
+
+}
+
+#header .breadcrumb-nav/*"Home" + Nav to den bar*/
+
+
+{
+
+
+background-color: rgba(10, 17, 24, 0.75);
+
+
+}
+
+.breadcrumb::after {
+    content: "CSS by #175812";
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none; /* Prevents blocking any clickable navigation links */
+}
+
+.breadcrumb-item.active,
+
+
+.breadcrumb-item + .breadcrumb-item:before/*"changes text color on bar"*/
+
+
+{
+
+
+color: #E0E6ED
+
+
+}
+
+#sidebar {
+
+
+background-color: rgba(10, 17, 24, 0.75);
+
+
+
+}
+
+#main {
+
+
+background-color: rgba(10, 17, 24, 0.75);
+	
+
+color: #E0E6ED
+	
+
+}
+
+
+
+
+
+.alert /* Notifications boxes */ {
+    border-radius: 5px;
+    border: none;
+    color: #E0E6ED !important; }
+
+
+
+#main .col-xl-3.col-sm-5.order-xl-12.order-4.text-center.text-break.featured-wolf img/*Border for featured wolf*/
+
+
+{
+
+	
+border-radius: 50%;
+    transform: scale(1.4916) !important; /* 1.25 = 125% size. Increase to 1.4, 1.5, etc. */
+    transform-origin: center center !important; /* Keeps scaling centered */
+    transition: transform 0.2s ease-in-out;
+	margin-top: 28px !important;
+    margin-bottom: 28px !important;
+
+}
+
+/*Select's Lead Wolf Image*/
+div.col-xl-3:nth-child(1) > div:nth-child(1) > a:nth-child(1){
+
+border-radius: 50%;
+		margin-top: 21px !important;
+
+}
+
+
+div.col-xl-3:nth-child(1) > div:nth-child(1){
+background-color: transparent!important
+}
+
+
+div.col-xl-3:nth-child(1) > div:nth-child(1) > a:nth-child(1) img{
+background-color: transparent!important;
+border-radius: 50%;
+}
+
+
+#main div.card.mb-3 div/*Buffer under Lead Wolf pic*/
+
+
+{
+
+
+background-color: transparent !important
+
+
+}
+
+.table th {
+background-image: url('https://i.img-den.com/363/HEADER_TEST.png') !important;
+  font-family: "The Nautigal", cursive;
+  font-weight: 400;
+  font-style: normal;}
+
+table .left,
+td.right,
+td.right.text-right/*Table Bits*/
+    {
+        background-color: rgba(26, 36, 48, 0.55)!important;}
+
+
+a.h4 {
+font-size: 30px!important
+}
+
+h4 {
+font-size: 20px!important
+}
+
+th.pt-1/*Lead name box*/
+
+
+{
+
+background-image: none !important;
+background-color: rgba(10, 17, 24, 0.01)!important
+
+
+}
+
+
+
+#main .col-md-6 .card.text-center /*Add Immortal Slot text box*/
+
+
+{
+
+
+background-color: transparent;
+
+border: none;
+
+
+}
+
+
+
+
+
+
+#footer/*Wolvden Legal sh-*/
+
+
+{
+
+
+background-color: transparent;
+
+
+}
+
+
+#lblFeaturedWolfTitle {
+position: relative !important;
+    top: -40px !important; 
+    z-index: 10 !important;
+	font-size: 20px
+}
+
+
+.table/*Pack Table/Lead Table*/
+
+
+{
+
+border: none;
+}
+
+.striped > tbody:nth-child(1) > tr:nth-child(1),
+.striped > tbody:nth-child(1) > tr:nth-child(3),
+.striped > tbody:nth-child(1) > tr:nth-child(5){
+	background-color: transparent!important
+}
+
+
+.table-striped tbody tr:nth-of-type(odd)/*odd numbers in pack table for the swapping colors look*/
+
+
+{
+
+
+background-color: rgba(37, 51, 66, 0.25)
+
+
+}
+
+
+
+
+.table .subheader/*table labels in pack table i.e. "name, stats," etc.*/
+
+
+{
+
+
+background-color: rgba(42, 34, 25, 0.55) !important;
+
+
+}
+
+
+
+
+.table .bottom/*Section with Den sorting/Update button*/
+
+
+{
+
+
+background-color: rgba(26, 36, 48, 0.55);
+
+
+border-top: 1px solid rgb(26, 36, 48)
+
+
+}
+
+
+
+
+.bg-success/*Exp/Survival Chance Bar*/
+
+
+{
+
+
+background-color: #3E5627 !important
+
+
+}
+
+
+
+
+.bg-primary/*Mood Bar*/
+
+
+{
+
+
+background-color: #526A75 !important
+
+
+}
+
+
+
+
+.bg-danger/*Hunger Bar*/
+
+
+{
+
+
+background-color: #A03232 !important
+
+
+}
+
+
+
+
+.bg-info/*HP Bar*/
+
+
+{
+
+
+background-color: #2D4351 !important
+
+
+}
+
+
+
+
+.bg-warning/*Energy Bar*/
+
+
+{
+
+
+background-color: #c49b56 !important
+
+
+}
+
+
+
+
+.form-control/*HTML text box, background for pack organizing dropdowns*/
+
+
+{
+
+
+background-color: rgb(26, 36, 48) !important;
+
+
+box-shadow: none !important;
+
+
+color: #E0E6ED !important;
+
+
+}
+
+
+
+
+#fraHTMLInputBar/*HTML buttons bar*/
+
+
+{
+
+
+background-color: rgb(37, 51, 66)
+
+
+}
+
+
+.btn.btn-htmlinput/*The buttons*/
+
+
+{
+
+
+background-color: rgba(10, 17, 24, 0.6);
+color: #E2C088
+
+
+}
+
+
+.btn.btn-htmlinput:hover/*Hover on buttons*/
+
+
+{
+
+
+background-color: rgba(226, 192, 136, 0.18);
+
+
+}
+
+
+
+
+
+/*Bookmark and Remove colors*/
+
+
+.text-danger {
+
+
+
+
+}
+
+
+
+
+.text-td-bottom/*Checkboxes under HTML textbox*/
+
+
+{
+
+
+color: #E0E6ED !important
+
+
+}
+
+
+
+
+#denCards .card-header/*The background of the images for breeding and such*/
+
+
+{
+
+
+background-color: #253342;
+
+
+}
+
+
+
+
+.btn-warning:not(:disabled):not(.disabled).active,
+
+
+.btn-warning:not(:disabled):not(.disabled):active,
+
+
+.show > .btn-warning.dropdown-toggle/*Click or Press spoiler*/
+
+
+{
+
+
+
+
+background-color: #3F7E84 !important;
+
+
+border-bottom-color: #3F7E84 !important;
+
+
+box-shadow: none !important;
+
+
+color: #0A1118;
+}
+
+.btn-danger,
+.btn-info,
+.btn-success,
+.btn-primary,
+.btn-warning,
+.btnChatSend /* All the buttons */ {
+    background-color: #CDB37C !important; 
+    border-bottom-color: #CDB37C !important;
+    box-shadow: none !important;
+    color: #0A1118 !important; 
+    border-radius: 3px;
+}
+
+
+.btn-danger:hover,
+
+
+.btn-info:hover,
+
+
+.btn-success:hover,
+
+
+.btn-primary:hover,
+
+
+.btn-warning:hover {
+
+
+box-shadow: 0 0 8px rgba(244, 208, 104, 0.5) !important;
+
+
+}
+
+
+
+
+
+
+h1 {
+  font-family: "The Nautigal", cursive;
+  font-weight: 700;
+  font-style: normal;    
+text-align: center;
+    font-size: 100px;
+    color: #f0e5ce; 
+ text-shadow: 
+    0 0 5px #E6D375,   
+    0 0 10px #E6D375,     
+    0 0 20px #E6D375,  
+    0 0 40px #E6D375; }
+
+
+h2,
+#lblPackLeaderTitle,
+th.pt-1 > a:nth-child(2) {
+
+  font-family: "The Nautigal", cursive;
+  font-weight: 700;
+  font-style: normal;    
+font-size: 30px;
+color: #F4F6F8;
+
+
+}
+
+
+
+
+a /*Link Color (all the annoying blue go poof)*/
+
+
+{
+
+
+color: #E6C894 !important;
+
+
+}
+
+.fa-paw,
+.fa-globe-americas,
+.fa-drumstick-bite,
+.fa-comments,
+.fa-feather-alt,
+.fa-calendar-alt,
+.fa-gem,
+li.nav-item:nth-child(8) > a:nth-child(1) > i:nth-child(1) {
+color: #A03232!important
+}
+
+
+a:hover/*Hover effect*/
+
+
+{
+
+
+color: #FFF0C2!important;
+
+
+}
+
+
+
+
+#main .nav-link,
+#main .nav-link-active{
+background-color: transparent!important;
+border: none;
+color: #E2C088!important
+}
+
+/* Make Nav Friends Again */
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px; /* Clean spacing between links on desktop & mobile */
+    text-align: center;
+}
+
+/* Strip fixed margins entirely */
+a.active {
+    margin: 0 !important;
+}
+
+#main .nav-link:hover,
+#main .nav-link-active:hover{
+color: #FFF0C2!important
+}
+
+
+
+#chatMessagePinned /*the newwwwwws*/ {
+
+
+background-color: #5D5140 !important;
+
+
+color: #0A1118 !important
+
+
+}
+}
+
+
+#fra_chatContainer {
+background-color: transparent!important }
+
+
+.s-chat-message:nth-child(even) {
+    background-color: #1A2430 !important; /* Solid Slate Navy */
+    color: #E0E6ED !important;
+}
+
+.s-chat-message:nth-child(odd) {
+    background-color: #121A22 !important; /* Solid Darker Slate */
+    color: #E0E6ED !important;
+}
+
+.s-chat-sidebar #label_currentChannel {
+
+
+background-color: #343840 !important;
+
+
+color: #D1D5DB !important
+
+
+}
+
+
+#fra_chatContainer #txtChatInput {
+
+
+background-color: rgb(26, 36, 48) !important;
+
+
+color: #E0E6ED !important;
+
+
+border: solid 1px #E0E6ED
+
+
+}
+
+
+
+
+/* img[src$="packdynasty.png"] {
+
+
+content: url('https://i.img-den.com/363/Belt_1__1_.jpg')!important;
+
+
+}
+
+
+
+
+
+
+/* img[src$="socializing.png"] {
+
+
+content: url('https://i.img-den.com/363/microphone-sound-music-karaoke-audio-260nw-2316125855-1_1_.jpg')!important;
+
+
+}
+
+
+
+
+img[src$="breeding.png"] {
+
+
+content: url('https://i.img-den.com/363/c153834d1b16d7cf37ca372d1519a5e2_1__1_.jpg')!important;
+
+
+}
+
+
+
+
+img[src$="nesting.png"] {
+
+
+content: url(https://i.img-den.com/363/taker_1_.jpg)!important
+
+
+}
+
+
+
+
+img[src$="pupsitting.png"] {
+
+
+content: url(https://i.img-den.com/363/locker_room_1__1_.jpg)!important
+
+
+}
+
+
+
+
+img[src$="packoverview.png"] {
+
+
+content: url(https://i.img-den.com/363/Raw_1_.jpg)
+
+
+}  */
+
+
+/* Fullscreen Fixed Ember Canvas */
+.ember-box {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    pointer-events: none !important;
+    z-index: 10 !important;
+    overflow: hidden !important; /* Cleanly clips stars as they fly off-screen */
+}
+
+
+/* ==========================================
+   1. TWINKLING STARS (Locked & Drift-Free)
+   ========================================== */
+.stars-layer {
+    position: absolute !important;
+    top: 0 !important;  /* Hard-anchors shadow grid to the top-left */
+    left: 0 !important;
+    width: 2px;
+    height: 2px;
+    border-radius: 50%;
+    background: #ffffff;
+    will-change: opacity; /* Offloads animation to GPU to prevent scrolling lag */
+}
+
+.stars-layer.group-1 {
+    box-shadow: 
+        5vw 5vh 2px #FFE699,   22vw 12vh 2px #70E1E8,  42vw 8vh 1px #ffffff,
+        65vw 5vh 2px #FFE699,   78vw 15vh 2px #70E1E8,  92vw 8vh 2px #ffffff,
+        85vw 28vh 1px #FFE699,  96vw 20vh 2px #70E1E8,  58vw 28vh 2px #ffffff;
+    animation: twinkleOne 3.2s infinite ease-in-out;
+}
+
+.stars-layer.group-2 {
+    box-shadow: 
+        12vw 45vh 2px #70E1E8,  35vw 38vh 1px #ffffff,  55vw 52vh 2px #FFE699,
+        72vw 40vh 1px #ffffff,  88vw 48vh 2px #70E1E8,  95vw 42vh 2px #FFE699,
+        82vw 62vh 1px #ffffff,  68vw 58vh 2px #FFE699,  90vw 68vh 2px #70E1E8;
+    animation: twinkleTwo 4.5s infinite ease-in-out;
+    animation-delay: 1.5s;
+}
+
+.stars-layer.group-3 {
+    width: 3px;
+    height: 3px;
+    box-shadow: 
+        15vw 18vh 2px #ffffff,  48vw 22vh 3px #70E1E8,  75vw 18vh 3px #FFE699,
+        91vw 25vh 2px #ffffff,  84vw 55vh 3px #70E1E8,  94vw 78vh 2px #FFE699,
+        62vw 82vh 3px #70E1E8,  28vw 75vh 2px #ffffff;
+    animation: twinkleThree 5s infinite ease-in-out;
+    animation-delay: 2.8s;
+}
+
+.stars-layer.group-4 {
+    box-shadow: 
+        8vw 82vh 1px #ffffff,   25vw 92vh 2px #70E1E8,  48vw 85vh 1px #FFE699,
+        68vw 94vh 2px #ffffff,   85vw 88vh 2px #70E1E8,  96vw 95vh 1px #FFE699,
+        78vw 76vh 2px #ffffff;
+    animation: twinkleOne 3.8s infinite ease-in-out;
+    animation-delay: 0.8s;
+}
+
+/* --- Pure Opacity Keyframe Animations (Zero Subpixel Drift) --- */
+@keyframes twinkleOne {
+    0%, 100% { opacity: 0.25; }
+    50%      { opacity: 1.0; }
+}
+
+@keyframes twinkleTwo {
+    0%, 100% { opacity: 0.15; }
+    50%      { opacity: 0.85; }
+}
+
+@keyframes twinkleThree {
+    0%, 100% { opacity: 0.3; }
+    50%      { opacity: 1.0; }
+}
+
+
+/* ==========================================
+   SHOOTING STARS (Balanced Natural 42° Arc)
+   ========================================== */
+.shooting-star {
+    position: absolute;
+    height: 2px;
+    border-radius: 999px;
+    opacity: 0;
+    pointer-events: none;
+    background: linear-gradient(to right, rgba(112, 225, 232, 0) 0%, #70E1E8 70%, #ffffff 100%);
+    filter: drop-shadow(0 0 6px #70E1E8);
+}
+
+/* 1. Upper Left -> Mid-Screen Diagonal Pass */
+.shooting-star.streak-1 {
+    top: 4%;
+    left: 2%;
+    width: 140px;
+    animation: shootDeepSweep 14s infinite ease-in-out;
+}
+
+/* 2. Mid Left -> Lower-Right Sweep */
+.shooting-star.streak-2 {
+    top: 22%;
+    left: 5%;
+    width: 130px;
+    animation: shootDeepSweep 13s infinite ease-in-out;
+    animation-delay: 3.5s;
+}
+
+/* 3. Upper Right -> Slices Off Right Edge */
+.shooting-star.streak-3 {
+    top: 6%;
+    left: 75%;
+    width: 110px;
+    animation: shootOffRight 10s infinite ease-in-out;
+    animation-delay: 6.5s;
+}
+
+/* 4. Center-Right -> Lower Floor Exit */
+.shooting-star.streak-4 {
+    top: 40%;
+    left: 18%;
+    width: 120px;
+    animation: shootOffCorner 14s infinite ease-in-out;
+    animation-delay: 8.5s;
+}
+
+
+/* --- Proportional Trajectory Keyframes --- */
+
+/* Main diagonal sweep (60vw across / 54vh down) */
+@keyframes shootDeepSweep {
+    0% {
+        transform: translateX(0) translateY(0) rotate(42deg);
+        opacity: 0;
+    }
+    1.5% {
+        opacity: 1;
+    }
+    14% {
+        transform: translateX(20vw) translateY(40vh) rotate(35deg);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(20vw) translateY(40vh) rotate(35deg);
+        opacity: 0;
+    }
+}
+
+/* Right Edge Exit (45vw across / 40vh down) */
+@keyframes shootOffRight {
+    0% {
+        transform: translateX(0) translateY(0) rotate(42deg);
+        opacity: 0;
+    }
+    1.5% {
+        opacity: 1;
+    }
+    12% {
+        transform: translateX(12vw) translateY(35vh) rotate(52deg);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(12vw) translateY(35vh) rotate(52deg);
+        opacity: 0;
+    }
+}
+
+/* Floor Exit (65vw across / 58vh down) */
+@keyframes shootOffCorner {
+    0% {
+        transform: translateX(0) translateY(0) rotate(42deg);
+        opacity: 0;
+    }
+    1.5% {
+        opacity: 1;
+    }
+    13% {
+        transform: translateX(22vw) translateY(45vh) rotate(52deg);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(22vw) translateY(45vh) rotate(52deg);
+        opacity: 0;
+    }
+}
+
+
+/* Horizontal Accordion Container */
+.punk-accordion {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 650px;
+    height: 250px;
+    margin: 15px auto;
+    font-family: "EB Garamond", serif !important;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+/* Individual Panel - Collapsed State */
+.acc-panel {
+    flex: 0 0 46px; /* Changed to 46px (even number) to eliminate subpixel rounding */
+    display: flex;
+    background-color: rgba(10, 17, 24, 0.85);
+    border: 1px solid #CDB37C; 
+    border-radius: 6px; 
+    box-shadow: 0 0 10px rgba(244, 208, 104, 0.2);
+    overflow: hidden;
+    transition: all 0.4s ease-in-out;
+}
+
+/* Hover Expansion State */
+.acc-panel:hover {
+    flex: 1;
+    border-color: #CDB37C;
+    box-shadow: 0 0 8px rgba(244, 208, 104, 0.4);
+}
+
+/* Vertical Sideways Label Bar (Crisp Vector Override) */
+.acc-label {
+    writing-mode: vertical-rl !important;
+    transform: rotate(180deg) !important; /* Restores correct top-to-bottom reading direction */
+    transform-origin: center center !important;
+
+    /* Forces Firefox Desktop out of bitmap snapshot mode into high-res vector rendering */
+    text-rendering: optimizeLegibility !important;
+    filter: blur(0px) !important; 
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+
+    font-family: "EB Garamond", serif !important;
+    font-size: 20px;
+    font-weight: 600;
+    color: #F4D068;
+    background-color: transparent;
+    padding: 15px 0;
+    text-align: center;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    flex-shrink: 0;
+    width: 46px !important; /* Matched to 46px so rotation stays on exact whole pixels */
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.acc-panel:hover .acc-label {
+    background-color: #5D5140;
+    color: #0A1118;
+}
+
+/* Content Inside Panel */
+.acc-content {
+    padding: 18px;
+    color: #E0E6ED;
+    font-family: "EB Garamond", serif !important;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-y: auto;
+    opacity: 0;
+    transition: opacity 0.3s ease 0.1s;
+    width: 100%;
+}
+
+.acc-panel:hover .acc-content {
+    opacity: 1;
+}
+
+.acc-content h3 {
+    font-family: "EB Garamond", serif !important;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 22px;
+    color: #E5B83B;
+    margin-top: 0;
+    letter-spacing: 1px;
+}
+
+ .text-success/*"Last Active"*/
+    {
+        color: #E0E6ED !important;
+    }
+
+
+.text-muted/*Hidden*/
+    {
+        color: #E0E6ED !important;    }
+
+    .font-weight-bold/*Account Settings*/
+    {
+        background-color: #9C8B70 !important; /* Deep Earthy Dark Beige */
+        border-bottom-color: #9C8B70 !important;
+        box-shadow: none !important;
+        color: #0A1118 !important; /* Deep Midnight Navy Text */
+        border-radius: 3px;
+    }
+
+	
+#main .card.bg-light.border/*Settings Checkboxes*/
+    {
+        background-color: transparent!important;
+        color: #E0E6ED!important;
+		border: none!important
+    }
+
+/*
+==================================================
+Below are box codes!! Can be extracted for Den CSS)
+==================================================
+*/
+
+
+/* Base Flexible Box — Expands to fit content */
+.punk-box {
+    background-color: rgba(10, 17, 24, 0.92);
+    border: 3px solid #CDB37C; /* Warm Brass Border */
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(244, 208, 104, 0.3); /* Soft Celestial Gold Halo */
+    color: #E0E6ED; /* Crisp Soft Slate Text */
+    padding: 20px;
+    margin: 15px auto;
+    width: 100%;
+    max-width: 100%; /* Default fills container width */
+    box-sizing: border-box;
+    word-wrap: break-word;
+}
+
+
+/* Optional Width Modifiers */
+.punk-box.sm { max-width: 300px; }
+.punk-box.md { max-width: 550px; }
+.punk-box.lg { max-width: 800px; }
+
+
+/* Custom Scroll Box */
+.punk-scroll-box {
+    background-color: rgba(10, 17, 24, 0.92);
+    border: 3px solid #CDB37C; /* Electric Cyan Border */
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(112, 225, 232, 0.4); /* Celestial Cyan Glow */
+    color: #E0E6ED; /* Soft Slate Text */
+    padding: 15px 20px;
+    max-height: 220px;
+    overflow-y: auto;
+    margin: 15px auto;
+    box-sizing: border-box;
+}
+
+
+/* Smooth Expandable Hover/Tap Box */
+.punk-hover-box {
+    background-color: rgba(10, 17, 24, 0.92);
+    border: 3px solid #CDB37C; /* Warm Brass Border */
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(212, 155, 75, 0.3);
+    color: #E0E6ED; /* Soft Slate Text */
+    padding: 15px 20px;
+    max-height: 65px; /* Collapsed preview height */
+    overflow: hidden;
+    /* Smooth 0.7s expansion curve */
+    transition: max-height 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 0.4s ease,
+                box-shadow 0.4s ease;
+    margin: 15px auto;
+    box-sizing: border-box;
+    cursor: pointer;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Hidden Content Fade + Slide Effect */
+.punk-hover-box .hover-content {
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity 0.4s ease 0.15s, transform 0.4s ease 0.15s;
+}
+
+/* Expanded State: Triggers on Hover OR Mobile Tap (Focus/Active) */
+.punk-hover-box:hover,
+.punk-hover-box:focus,
+.punk-hover-box:focus-within,
+.punk-hover-box:active {
+    max-height: 350px;
+    border-color: #CDB37C; /* Snaps to Luminous Gold */
+    box-shadow: 0 0 20px rgba(244, 208, 104, 0.5); /* Gold Glow Expansion */
+}
+
+/* Fade In Inner Text When Expanded */
+.punk-hover-box:hover .hover-content,
+.punk-hover-box:focus .hover-content,
+.punk-hover-box:focus-within .hover-content,
+.punk-hover-box:active .hover-content {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Header Hint Badge */
+.punk-hover-box .hover-hint {
+    display: block;
+    float: right;
+    color: #F4D068; /* Luminous Gold Hint */
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* Custom Button with 3D Depth & Spacing */
+a[title="btn"] {
+    display: inline-block !important;
+    background-color: #70E1E8 !important; /* Electric Cyan */
+    color: #0A1118 !important; /* Deep Midnight Navy Text */
+    border: none !important;
+    border-bottom: 3px solid #3F7E84 !important; /* Muted Cyan 3D Bevel Edge */
+    border-radius: 4px !important;
+    padding: 8px 20px !important;
+    margin: 14px 0 !important;
+    font-family: 'Bebas Neue', 'Arial Black', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    letter-spacing: 1px !important;
+    text-decoration: none !important;
+    text-transform: uppercase !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4) !important;
+    transition: all 0.15s ease-in-out !important;
+    cursor: pointer !important;
+}
+
+a[title="btn"]:hover {
+    background-color: #A6F4F8 !important; /* Luminous Ice Cyan */
+    border-bottom-color: #529B9F !important; /* Bevel Brightens on Lift */
+    box-shadow: 0 0 10px rgba(244, 208, 104, 0.6) !important; /* Tiny Gold Glow */
+    color: #0A1118 !important;
+    transform: translateY(-1px) !important;
+    text-decoration: none !important;
+}
+
+a[title="btn"]:active {
+    transform: translateY(2px) !important;
+    border-bottom-width: 1px !important;
+}
+
+div.card:nth-child(23),
+div.card:nth-child(23) > div:nth-child(1),
+#groveServices,
+#groveServices > div:nth-child(1),
+#groveServices > form:nth-child(2),
+#groveServices > form:nth-child(2) > div:nth-child(1),
+div.card:nth-child(22) > div:nth-child(1),
+div.card:nth-child(22) > div:nth-child(1) > div:nth-child(1) {
+background-color: transparent !important;
+border: none !important
+}
+
+
+.card-body,
+.card.mb-3 {
+background-color: rgba(10, 17, 24, 0.92) !important;
+border: none !important
+}
+
+
+.multi-column > div:nth-child(1) > div:nth-child(1),
+#quest-widget > div:nth-child(1),
+.multi-column > div:nth-child(2) > div:nth-child(1),
+div.card:nth-child(3) > div:nth-child(1),
+div.card:nth-child(4) > div:nth-child(1),
+div.card:nth-child(5) > div:nth-child(1),
+div.p-0,
+div.d-none > div:nth-child(1),
+#sidebar .card-body /* Melvin Missions and other cards on left side */ {
+    background-color: rgba(26, 36, 48, 0.85) !important;
+    border: 1px solid #CDB37C !important; 
+    border-radius: 10px !important;
+    box-shadow: 0 0 5px rgba(205, 179, 124, 0.4) !important; 
+    color: #E0E6ED;}
+
+.multi-column > div:nth-child(1),
+#quest-widget,
+div.card:nth-child(3),
+div.card:nth-child(4),
+div.card:nth-child(5),
+div.d-none,
+.multi-column > div:nth-child(2),
+#card-chat,
+div.card:nth-child(6) {
+border: none!important;
+border-radius: 10px!important
+}
+
+
+div.progress {
+background-color: #000000!important
+}
+
+#feedAll > div:nth-child(1) > div:nth-child(1) > h2:nth-child(1),
+#playAll > div:nth-child(1) > div:nth-child(1) > h2:nth-child(1) {
+font-family: Roboto
+}
+
+#feedAll > div:nth-child(1) > div:nth-child(1) > h2:nth-child(1) > a:nth-child(2),
+#playAll > div:nth-child(1) > div:nth-child(1) > h2:nth-child(1) > a:nth-child(2) {
+color: #E6C894!important;    
+font-family: Roboto
+}
+
+#feedAll > div:nth-child(1) > div:nth-child(1) > h2:nth-child(1) > a:nth-child(2):hover,
+#playAll > div:nth-child(1) > div:nth-child(1) > h2:nth-child(1) > a:nth-child(2):hover {
+color: #E6C894!important
+}
+
+table.table:nth-child(11) > tbody:nth-child(1) > tr:nth-child(1) > th:nth-child(1),
+table.table:nth-child(12) > tbody:nth-child(1) > tr:nth-child(1) > th:nth-child(1),
+table.table:nth-child(13) > tbody:nth-child(1) > tr:nth-child(1) > th:nth-child(1),
+table.table:nth-child(14) > tbody:nth-child(1) > tr:nth-child(1) > th:nth-child(1),
+.top {
+font-size: 30px!important;}
+
+
+.container-fluid > div:nth-child(1) {
+    padding-top: 15px !important;}
+
+div.col-3:nth-child(1) > a:nth-child(1) > div:nth-child(1) > div:nth-child(1),
+div.col-3:nth-child(2) > a:nth-child(1) > div:nth-child(1) > div:nth-child(1),
+div.col-3:nth-child(3) > a:nth-child(1) > div:nth-child(1) > div:nth-child(1),
+div.col-3:nth-child(4) > a:nth-child(1) > div:nth-child(1) > div:nth-child(1) {
+color: #E6C894!important
+} 
+
+#sidebar .small,
+#sidebar .small span,
+#sidebar small {
+font-size: 15px!important
+}
+
+/* Prevent #btnPreviewDisplay from wrapping into a double-height box */
+#btnPreviewDisplay {
+    white-space: nowrap !important; /* Keeps "Preview Den HTML" on one line */
+    width: auto !important;         /* Removes any width caps */
+    max-width: none !important;     /* Unlocks horizontal expansion */
+    height: auto !important;        /* Keeps height tied directly to text padding */
+}
