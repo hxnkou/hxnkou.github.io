@@ -1,7 +1,7 @@
 /* Spoiler buttons */
 .btn-warning {
     background: rgb(20, 23, 32)!important;
-    color: rgb(0, 0, 0) !important;
+    color: #ffffff !important;
     border:2px solid rgb(14, 17, 24);
     font-weight: bold;
     box-shadow:none;
@@ -9,7 +9,7 @@
 /* Spoiler Hover */
 .btn-warning:hover, .btn-warning:focus {
     background: rgb(37, 45, 58) !important;
-    color: rgb(0, 0, 0) !important;
+    color: #ffffff !important;
     border:2px solid rgb(14, 17, 24);
     font-weight: bold;
     box-shadow:none;
@@ -40,5 +40,5 @@
 
 
 .btn-warning.dropdown-toggle:focus {
-    box-shadow: rgb(190, 164, 255)
+    box-shadow: rgb(37, 45, 58)
 }
