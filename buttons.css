@@ -1,0 +1,44 @@
+/* Spoiler buttons */
+.btn-warning {
+    background: rgb(20, 23, 32)!important;
+    color: rgb(0, 0, 0) !important;
+    border:2px solid rgb(14, 17, 24);
+    font-weight: bold;
+    box-shadow:none;
+}
+/* Spoiler Hover */
+.btn-warning:hover, .btn-warning:focus {
+    background: rgb(37, 45, 58) !important;
+    color: rgb(0, 0, 0) !important;
+    border:2px solid rgb(14, 17, 24);
+    font-weight: bold;
+    box-shadow:none;
+}
+
+.btn-warning.dropdown-toggle {
+    color: #fff;
+    background-color: #000000;
+    border-color: rgb(14, 17, 24);
+}
+/* Keep your original rules as-is ... */
+
+/* ADDITION: Only override the focus/active border */
+.btn-warning:focus,
+.btn-warning:active,
+.btn-warning.active,
+.show > .btn-warning.dropdown-toggle {
+    border-color: #d1bfff !important;
+    box-shadow: 0 0 0 0.25rem #b59ef0 !important; /* optional glow */
+}
+/* Change text to white when spoiler is active/open */
+.btn-warning.active,
+.btn-warning:active,
+.show > .btn-warning.dropdown-toggle {
+    color: #ffffff !important; /* text becomes white */
+}
+
+
+
+.btn-warning.dropdown-toggle:focus {
+    box-shadow: rgb(190, 164, 255)
+}
