@@ -1,34 +1,31 @@
 /* Spoiler buttons */
-.btn-warning {
-    background: rgb(20, 23, 32)!important;
-    color: #ffffff !important;
-    border:2px solid rgb(14, 17, 24);
-    font-weight: bold;
-    box-shadow:none;
-}
-/* Spoiler Hover */
-.btn-warning:hover, .btn-warning:focus {
-    background: rgb(37, 45, 58) !important;
-    color: #ffffff !important;
-    border:2px solid rgb(14, 17, 24);
-    font-weight: bold;
-    box-shadow:none;
+.btn-warning /* Report button */ {
+    background: rgba(27, 37, 48, .2);
+    color: #b3b3b3;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(0, 0, 0, .3);
+    border-bottom: transparent;
+}.btn-warning:hover {
+    background: transparent;
+    color: #e6e6e6;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(0, 0, 0, .3);
 }
 
 .btn-warning.dropdown-toggle {
-    color: #fff;
+    color: #e6e6e6;
     background-color: #000000;
-    border-color: rgb(14, 17, 24);
+    border-color: rgb(27, 37, 48, .2);
 }
 /* Keep your original rules as-is ... */
 
 /* ADDITION: Only override the focus/active border */
-.btn-warning:focus,
+/* .btn-warning:focus,
 .btn-warning:active,
 .btn-warning.active,
 .show > .btn-warning.dropdown-toggle {
     border-color: #d1bfff !important;
-    box-shadow: 0 0 0 0.25rem #b59ef0 !important; /* optional glow */
+    box-shadow: 0 0 0 0.25rem #b59ef0 !important; */ /* optional glow */
 }
 /* Change text to white when spoiler is active/open */
 .btn-warning.active,
@@ -40,5 +37,5 @@
 
 
 .btn-warning.dropdown-toggle:focus {
-    box-shadow: rgb(37, 45, 58)
+    box-shadow: rgb(27, 37, 48, .2)
 }
